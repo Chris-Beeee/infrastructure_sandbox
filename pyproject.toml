@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -v --html=report.html --self-contained-html"
+testpaths = [
+    "tests",
+]
+pythonpath = [
+    "."
+]
