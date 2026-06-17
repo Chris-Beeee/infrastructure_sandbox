@@ -1,4 +1,4 @@
-# 🛠️ Windows Check and Reporting Framework
+# Windows Check and Reporting Framework
 
 A robust, lightweight, and modern infrastructure check and reporting framework built with **Python**, **pytest**, and **PowerShell**. 
 
@@ -6,7 +6,7 @@ It enables "Infrastructure as Code"-style assertions for Windows server/workstat
 
 ---
 
-## 📋 Prerequisites & Setup
+## Prerequisites & Setup
 
 ### 1. System Requirements
 - **Windows OS** (with PowerShell 5.1 or newer).
@@ -19,7 +19,7 @@ If you are opening and editing this repository in an IDE, we highly recommend in
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 1. Open a **PowerShell** terminal in the root of this repository.
 2. Run the orchestrator script:
@@ -34,7 +34,7 @@ Once execution finishes:
 
 ---
 
-## 📂 Repository Layout
+## Repository Layout
 
 ```
 infrastructure_sandbox/
@@ -54,7 +54,7 @@ infrastructure_sandbox/
 
 ---
 
-## ⚙️ How to Customize Checks
+## How to Customize Checks
 
 All check parameters are defined cleanly in a single location: [`tests/conftest.py`](file:///c:/Users/cex/PycharmProjects/infrastructure_sandbox/tests/conftest.py).
 
