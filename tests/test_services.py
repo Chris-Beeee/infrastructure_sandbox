@@ -14,7 +14,7 @@ def test_windows_services_status(target_services):
     if isinstance(services_data, dict):
         services_data = [services_data]
 
-    # 2. Display our beautifully styled Rich report in the console
+    # 2. Display Rich report in console
     display_services_report(services_data)
 
     # 3. Assertions

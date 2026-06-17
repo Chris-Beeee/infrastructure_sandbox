@@ -43,6 +43,8 @@ def test_folder_structure_integrity(folder_checks):
         display_folder_check_report(folder_path, expected_files, files_list, missing_files)
 
         # 4. Perform assertion on missing files
-        assert len(missing_files) == 0, (
-            f"Folder '{folder_path}' is missing expected file(s): {', '.join(missing_files)}"
-        )
+        if len(missing_files) > 0:
+            pytest.fail(
+                f"Folder '{folder_path}' is missing expected file(s): {', '.join(missing_files)}",
+                pytrace=False
+            )
